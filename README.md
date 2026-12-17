@@ -3,8 +3,6 @@
 Welcome to my **Data Structures and Algorithms (DSA)** practice repository. I solve LeetCode problems in **Java** and document each problem with its description, examples, approach, dry run guidance, solution file link, and complexity analysis.
 
 ## Progress
-- **Challenge:** 150 Days of DSA
-- **Language:** Java
 - **Platform:** LeetCode
 
 ## Problem Explanations
